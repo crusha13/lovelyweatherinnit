@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+}
+
+body {
+    background: #222;
+}
+
+.card {
+    width: 90%;
+    max-width: 410px;
+    margin: 100px auto 0;
+    margin-bottom: 50px;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px 15px;
+}
+
+.search {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.search input {
+    height: 60px;
+    width: 40%;
+    margin-right: 30px;
+    padding: 5px 25px;
+    border-radius: 30px;
+    outline: 0;
+    font-size: 18px;
+    flex: 1;
+    border-color: black;
+    border-style: solid
+}
+
+.heading {
+    padding: 10px;
+    font-size: 25px;
+    font-style: italic;
+}
+
+.search button {
+    height: 80px;
+    width: 80px;
+    outline: 0;
+    border-radius: 50%;
+    border-style: solid;
+    border-color: black;
+    background: white;
+    margin-right: 16px;
+    cursor: pointer;
+}
+
+.weather {
+    margin-top: 60px;
+    padding-top: 10px;
+    padding-bottom: 10;
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.weather i {
+    font-size: 100px;
+}
+
+.temptext {
+    margin: 10px;
+    font-size: 26px;
+}
+
+.desc {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.location {
+    font-size: 30px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.windhum {
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+}
+
+.wind {
+    margin: 5px;
+    padding: 5px;
+}
+
+.wind i {
+    font-size: 72px;
+}
+
+.humidity {
+    margin: 5px;
+    padding: 5px;
+}
+
+.humidity i {
+    font-size: 72px;
+    margin-bottom: 10px;
+}

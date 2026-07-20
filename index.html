@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lovely Weather Innit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="weather-icons-wind.css">
+    <link rel="stylesheet" href="weather-icons-wind.min.css">
+    <link rel="stylesheet" href="weather-icons.css">
+    <link rel="stylesheet" href="weather-icons.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+    </style>
+</head>
+<body>
+    <div class="card">
+        <section id="tagline ">
+        <p class="heading">The weather's lovely innit?</p>
+        </section>
+        <section class="search">
+            <input type="text" placeholder="Enter city name" spellcheck="false">
+            <button><img src="icons/search.png" alt="search" id="searchicon"></button>
+        </section>
+        <section class="weather">
+            <i class="wi wi-day-cloudy"></i>
+            <div class="temptext">
+                <p class="temp">25°C</p>
+                <p class="desc">Slightly cloudy</p>
+                <p class="location">London, UK</p>
+            </div>
+        </section>
+        <section class="windhum">
+            <div class ="wind">
+                <i class="wi wi-direction-right"></i>
+                <p class="wind-speed">Average: 10 km/h</p>
+                <p class="wind-gust">Gusts: 15 km/h</p>
+                <p class="wind-direction">Direction: East</p>
+            </div>
+            <div class="humidity">
+                <i class="wi wi-humidity"></i>
+                <p class="humidity-value">60%</p>
+            </div>
+        </section>
+    </div>
+    
+</body>
+</html>
