@@ -19,11 +19,11 @@
         <p class="heading">The weather's lovely innit?</p>
         </section>
         <section class="search">
-            <input type="text" placeholder="Enter city name" spellcheck="false">
-            <button><img src="icons/search.png" alt="search" id="searchicon"></button>
+            <input id="autocomplete" type="text" placeholder="Enter city name" spellcheck="false">
+            <!-- <button><img src="icons/search.png" alt="search" id="searchicon"></button> -->
         </section>
         <section class="weather">
-            <i class="wi wi-day-cloudy"></i>
+            <i id="weather-icon" class="wi wi-day-cloudy"></i>
             <div class="temptext">
                 <p class="temp">25°C</p>
                 <p class="desc">Slightly cloudy</p>
@@ -32,10 +32,9 @@
         </section>
         <section class="windhum">
             <div class ="wind">
-                <i class="wi wi-direction-right"></i>
+                <i id="wind-direction-icon" class="wi wi-direction-right"></i>
                 <p class="wind-speed">Average: 10 km/h</p>
                 <p class="wind-gust">Gusts: 15 km/h</p>
-                <p class="wind-direction">Direction: East</p>
             </div>
             <div class="humidity">
                 <i class="wi wi-humidity"></i>
@@ -43,6 +42,9 @@
             </div>
         </section>
     </div>
-    
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key={}&libraries=places&callback=initAutocomplete" async defer></script>
+</script>
+<script src="script.js"></script>
 </body>
 </html>

@@ -31,8 +31,6 @@ body {
 
 .search input {
     height: 60px;
-    width: 40%;
-    margin-right: 30px;
     padding: 5px 25px;
     border-radius: 30px;
     outline: 0;
