@@ -1,5 +1,5 @@
 # lovelyweatherinnit
-This objective of this project is to create a frontend web app that shows the weather forecast in a chosen location. This project utilises HTML, CSS, Javascript, and usage of Google and OpenWeather APIs.
+The objective of this project is to create a frontend web app that shows the weather forecast in a chosen location. This project utilises HTML, CSS, Javascript, and usage of Google and OpenWeather APIs.
 
 ## Showcase
 
@@ -23,5 +23,7 @@ I had to get familiar with calling APIs and manipulating their data. Google's AP
 - Feels like temperature when hovering on the actual temperature
 
 ## Credits
-All code written was mostly by me, however the initAutocomplete() and onPlaceChanged() functions drew heavily from Google's video on working the API. https://youtu.be/tb74_C66fD4
+All code written was mostly by me, however the initAutocomplete() and onPlaceChanged() functions drew heavily from [Google's video](https://youtu.be/tb74_C66fD4) on working the API. 
+
+Weather icons and integration are created by [Erik Flowers](https://github.com/erikflowers/weather-icons). 
 
