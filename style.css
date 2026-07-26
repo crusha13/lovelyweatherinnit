@@ -3,6 +3,7 @@
     padding: 0;
     font-family: "Open Sans", sans-serif;
     font-weight: 600;
+    box-sizing: border-box;
 }
 
 body {
@@ -21,8 +22,9 @@ body {
 }
 
 .search {
-    width: 100%;
+    /* width: 100%; */
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: space-between;
     margin-top: 10px;
@@ -30,7 +32,9 @@ body {
 }
 
 .search input {
-    height: 60px;
+    width: 100%;
+    max-width: 350px;
+    height: 100px;
     padding: 5px 25px;
     border-radius: 30px;
     outline: 0;
@@ -44,18 +48,6 @@ body {
     padding: 10px;
     font-size: 25px;
     font-style: italic;
-}
-
-.search button {
-    height: 80px;
-    width: 80px;
-    outline: 0;
-    border-radius: 50%;
-    border-style: solid;
-    border-color: black;
-    background: white;
-    margin-right: 16px;
-    cursor: pointer;
 }
 
 .weather {
@@ -108,10 +100,122 @@ body {
 
 .humidity {
     margin: 5px;
-    padding: 5px;
+    padding-bottom: 10px;
 }
 
 .humidity i {
     font-size: 72px;
     margin-bottom: 10px;
+    padding-bottom: 15px;
+}
+
+.pac-item {
+    font-family: "Open Sans", sans-serif;
+    padding-left: 23px;
+    padding-right: 10px;
+}
+
+.pac-item-query {
+    font-size: 18px;
+}
+
+.pac-item {
+    width: auto;
+    border-radius: 20px;
+    border-color: black;
+}
+
+.pac-container {
+    background-color: white;
+    border: none;
+    box-shadow: none;
+}
+
+.dt-container {
+    padding-top: 30px;
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.date-container {
+    margin-left: 10px;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.time-container {
+    display: flex;
+    align-items: center;
+}
+
+#day {
+    /* padding-top: 25px; */
+    font-size: 20px;
+}
+
+#date {
+    font-size: 16px;
+    font-style: italic;
+}
+
+#time {
+    font-size: 20px;
+}
+
+#left-arrow,
+#right-arrow {
+    font-size: 40px;
+    height: 40px;
+    width: 40px;
+    padding-right: 5px;
+    padding-left: 5px;
+    border: 2px solid transparent;
+    border-radius: 50%;
+}
+
+.date-text-container {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+#left-arrow:hover,
+#right-arrow:hover {
+    cursor: pointer;
+    border-color: black;
+}
+
+.tempwrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.temp {
+    padding-left: 30px;
+}
+
+.help {
+    margin-left: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    font-size: 20px;
+    height: 30px;
+    width: 30px;
+    border: 3px solid black;
+    border-radius: 50%;
+    line-height: 1;
+}
+
+#help-box {
+    display: none;
+    position: absolute;
+    width: 20%;
+    background-color: white;
 }

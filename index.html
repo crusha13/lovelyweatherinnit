@@ -20,31 +20,50 @@
         </section>
         <section class="search">
             <input id="autocomplete" type="text" placeholder="Enter city name" spellcheck="false">
-            <!-- <button><img src="icons/search.png" alt="search" id="searchicon"></button> -->
+            <div class="dt-container">
+                <section class="date-container">
+                    <div class="date-text-container">
+                        <p id="day"></p>
+                        <p id="date"></p>
+                    </div>
+                </section>
+                <section class="time-container">
+                    <i class="wi wi-direction-left" id="left-arrow"></i>
+                    <p id="time"></p>
+                    <i class="wi wi-direction-right" id="right-arrow"></i>
+                </section>
+            </div>
         </section>
         <section class="weather">
             <i id="weather-icon" class="wi wi-day-cloudy"></i>
             <div class="temptext">
-                <p class="temp">25°C</p>
-                <p class="desc">Slightly cloudy</p>
-                <p class="location">London, UK</p>
+                <div class="tempwrapper">
+                    <p class="temp"></p>
+                    <div id="helpwrapper">
+                        <p class="help" id="help">?</p>
+                    </div>
+                    <div class="help-box" id="help-box">
+                        <p class="help-text" id="help-text"></p>
+                    </div>
+                </div>
+                <p class="desc"></p>
+                <p class="location"></p>
             </div>
         </section>
         <section class="windhum">
             <div class ="wind">
                 <i id="wind-direction-icon" class="wi wi-direction-right"></i>
-                <p class="wind-speed">Average: 10 km/h</p>
-                <p class="wind-gust">Gusts: 15 km/h</p>
+                <p class="wind-speed"></p>
+                <p class="wind-gust"></p>
             </div>
             <div class="humidity">
                 <i class="wi wi-humidity"></i>
-                <p class="humidity-value">60%</p>
+                <p class="humidity-value"></p>
             </div>
         </section>
     </div>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-<script src="https://maps.googleapis.com/maps/api/js?key={KEY}&libraries=places&callback=initAutocomplete" async defer></script>
-</script>
 <script src="script.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key={API KEY}&libraries=places&callback=initAutocomplete" defer></script>
 </body>
 </html>
